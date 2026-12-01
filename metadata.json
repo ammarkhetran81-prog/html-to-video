@@ -1,0 +1,6 @@
+{
+  "name": "HTML to Video",
+  "description": "Preview animated HTML in a sandboxed stage and record high-FPS WebM videos directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
